@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MiniGenios_.Sumas"
+             Title="Sumas">
+
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+            <!-- Lista de imágenes de la A a la Z más grandes -->
+            <Image Source="s1.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="s2.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="s3.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="s4.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="s5.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="s6.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="s7.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="s8.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="s9.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="s10.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="s11.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="s12.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="s13.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="s14.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="s15.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="s16.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="s17.jpg" HeightRequest="700" Aspect="AspectFit"/>
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

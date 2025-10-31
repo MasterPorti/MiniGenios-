@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MiniGenios_.NoticiasWeb"
+             Title="Noticias"
+             BackgroundColor="White">
+
+    <Grid RowDefinitions="Auto,*" Padding="0">
+        <ActivityIndicator x:Name="Loader"
+                           Margin="10"
+                           IsVisible="True"
+                           IsRunning="True" />
+        <WebView x:Name="Web"
+                 Grid.Row="1"
+                 Navigating="Web_Navigating"
+                 Navigated="Web_Navigated" />
+    </Grid>
+</ContentPage>

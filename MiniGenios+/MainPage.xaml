@@ -1,0 +1,179 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MiniGenios_.MainPage">
+
+
+    <TableView Intent="Menu" HasUnevenRows="True" x:Name="Menu">
+        <TableRoot>
+
+            <TableSection>
+                <ViewCell Height="95">
+                    <StackLayout Orientation="Horizontal">
+                        <Label Text="App Version 1.0"
+                               TextColor="Blue"
+                               FontAttributes="Bold"
+                               VerticalOptions="Center"
+                               Margin="15,0,50,0"/>
+                        <Image Source="ninos.png"
+                               Margin="80,0,10,0"
+                               WidthRequest="120"
+                               HeightRequest="80"/>
+                    </StackLayout>
+                </ViewCell>
+            </TableSection>
+
+            <TableSection>
+
+                <ViewCell Height="65" x:Name="AprenderLeer" Tapped="AprenderLeer_Tapped">
+                    <StackLayout Orientation="Horizontal">
+                        <Image Source="leer.png"
+                               WidthRequest="50"
+                               HeightRequest="50"
+                               Margin="15,0,15,0"/>
+                        <Label Text="Aprender a leer"
+                               TextColor="Gray"
+                               FontAttributes="Bold"
+                               VerticalOptions="Center"/>
+                    </StackLayout>
+                </ViewCell>
+
+                <ViewCell Height="65" x:Name="AprenderHablar" Tapped="AprenderHablar_Tapped">
+                    <StackLayout Orientation="Horizontal">
+                        <Image Source="hablar.png"
+                               WidthRequest="50"
+                               HeightRequest="50"
+                               Margin="15,0,15,0"/>
+                        <Label Text="Aprender a Hablar"
+                               TextColor="Gray"
+                               FontAttributes="Bold"
+                               VerticalOptions="Center"/>
+                    </StackLayout>
+                </ViewCell>
+
+                <ViewCell Height="65" x:Name="Sumas" Tapped="Sumas_Tapped">
+                    <StackLayout Orientation="Horizontal">
+                        <Image Source="sumar.png"
+                               WidthRequest="50"
+                               HeightRequest="50"
+                               Margin="15,0,15,0"/>
+                        <Label Text="Sumas"
+                               TextColor="Gray"
+                               FontAttributes="Bold"
+                               VerticalOptions="Center"/>
+                    </StackLayout>
+                </ViewCell>
+
+                <ViewCell Height="65" x:Name="Restas" Tapped="Restas_Tapped">
+                    <StackLayout Orientation="Horizontal">
+                        <Image Source="restar.png"
+                               WidthRequest="50"
+                               HeightRequest="50"
+                               Margin="15,0,15,0"/>
+                        <Label Text="Restas"
+                               TextColor="Gray"
+                               FontAttributes="Bold"
+                               VerticalOptions="Center"/>
+                    </StackLayout>
+                </ViewCell>
+
+                <ViewCell Height="65" x:Name="Multiplicaciones" Tapped="Multiplicar_Tapped">
+                    <StackLayout Orientation="Horizontal">
+                        <Image Source="multiplicar.png"
+                               WidthRequest="50"
+                               HeightRequest="50"
+                               Margin="15,0,15,0"/>
+                        <Label Text="Multiplicaciones"
+                               TextColor="Gray"
+                               FontAttributes="Bold"
+                               VerticalOptions="Center"/>
+                    </StackLayout>
+                </ViewCell>
+
+                <ViewCell Height="65" x:Name="Divisiones" Tapped="Dividir_Tapped">
+                    <StackLayout Orientation="Horizontal">
+                        <Image Source="dividir.png"
+                               WidthRequest="50"
+                               HeightRequest="50"
+                               Margin="15,0,15,0"/>
+                        <Label Text="Divisiones"
+                               TextColor="Gray"
+                               FontAttributes="Bold"
+                               VerticalOptions="Center"/>
+                    </StackLayout>
+                </ViewCell>
+
+                <ViewCell Height="65" x:Name="Colores" Tapped="Colores_Tapped">
+                    <StackLayout Orientation="Horizontal">
+                        <Image Source="colores.png"
+                               WidthRequest="50"
+                               HeightRequest="50"
+                               Margin="15,0,15,0"/>
+                        <Label Text="Colores"
+                               TextColor="Gray"
+                               FontAttributes="Bold"
+                               VerticalOptions="Center"/>
+                    </StackLayout>
+                </ViewCell>
+
+                <ViewCell Height="65" x:Name="Sonidos" Tapped="Sonidos_Tapped">
+                    <StackLayout Orientation="Horizontal">
+                        <Image Source="sonidos.png"
+                               WidthRequest="50"
+                               HeightRequest="50"
+                               Margin="15,0,15,0"/>
+                        <Label Text="Sonidos"
+                               TextColor="Gray"
+                               FontAttributes="Bold"
+                               VerticalOptions="Center"/>
+                    </StackLayout>
+                </ViewCell>
+
+                <ViewCell Height="65" x:Name="AcercaDe" Tapped="AcercaDe_Tapped">
+                    <StackLayout Orientation="Horizontal">
+                        <Image Source="acerca.png"
+                               WidthRequest="50"
+                               HeightRequest="50"
+                               Margin="15,0,15,0"/>
+                        <Label Text="Acerca de"
+                               TextColor="Gray"
+                               FontAttributes="Bold"
+                               VerticalOptions="Center"/>
+                    </StackLayout>
+                </ViewCell>
+
+
+
+
+
+
+
+
+
+
+
+
+                <ViewCell Height="65" x:Name="NoticiasMenu" Tapped="NoticiasMenu_Tapped">
+                    <StackLayout Orientation="Horizontal">
+                        <Image Source="noticias.png"
+               WidthRequest="50"
+               HeightRequest="50"
+               Margin="15,0,15,0"/>
+                        <Label Text="Noticias"
+               TextColor="Gray"
+               FontAttributes="Bold"
+               VerticalOptions="Center"/>
+                    </StackLayout>
+                </ViewCell>
+
+
+
+
+
+
+
+
+            </TableSection>
+        </TableRoot>
+    </TableView>
+</ContentPage>

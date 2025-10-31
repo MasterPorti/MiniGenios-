@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MiniGenios_.Restas"
+             Title="Restas">
+
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+            <!-- Lista de imágenes de la A a la Z más grandes -->
+            <Image Source="r1.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="r2.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="r3.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="r4.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="r5.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="r6.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="r7.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="r8.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="r9.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="r10.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="r11.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="r12.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="r13.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="r14.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="r15.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="r16.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="r17.jpg" HeightRequest="700" Aspect="AspectFit"/>
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

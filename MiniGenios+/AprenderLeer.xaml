@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MiniGenios_.AprenderLeer"
+             Title="Aprender a Leer">
+
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+            <!-- Lista de imágenes de la A a la Z más grandes -->
+            <Image Source="a.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="b.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="c.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="d.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="e.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="f.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="g.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="h.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="i.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="j.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="k.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="l.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="m.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="n.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="nn.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="o.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="p.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="q.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="r.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="s.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="t.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="u.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="v.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="w.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="x.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="y.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Image Source="z.jpg" HeightRequest="400" Aspect="AspectFit"/>
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

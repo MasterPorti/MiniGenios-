@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MiniGenios_.Sonidos"
+             Title="Sonidos">
+
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+            <Label Text="Elige un sonido (10s)"
+                   FontSize="22"
+                   HorizontalOptions="Center" />
+
+            <Button Text="🌊 Mar"    Clicked="Mar_Clicked" />
+            <Image Source="oceano.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Button Text="🔥 Fuego"  Clicked="Fuego_Clicked" />
+            <Image Source="fuego.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Button Text="💨 Viento" Clicked="Viento_Clicked" />
+            <Image Source="viento.jpg" HeightRequest="400" Aspect="AspectFit"/>
+            <Button Text="🌧️ Lluvia" Clicked="Lluvia_Clicked" />
+            <Image Source="lluvia.jpg" HeightRequest="400" Aspect="AspectFit"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

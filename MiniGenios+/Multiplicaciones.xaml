@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MiniGenios_.Multiplicaciones"
+             Title="Multiplicaciones">
+
+
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+            <!-- Lista de imágenes de la A a la Z más grandes -->
+            <Image Source="m1.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m2.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m3.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m4.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m5.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m6.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m7.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m8.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m9.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m10.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m11.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m12.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m13.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m14.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m15.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m16.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m17.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m18.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m19.jpg" HeightRequest="700" Aspect="AspectFit"/>
+            <Image Source="m20.jpg" HeightRequest="700" Aspect="AspectFit"/>
+        </StackLayout>
+    </ScrollView>
+</ContentPage>
